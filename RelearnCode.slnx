@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RelearnCode.Labs/RelearnCode.Labs.csproj" />
+  </Folder>
+</Solution>
