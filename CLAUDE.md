@@ -40,13 +40,14 @@ Goals → concept in plain words with an everyday picture → the concept in sev
 - Right side of an assignment runs first, then it's stored.
 
 ## Where we are (update at the end of every session)
-- **Last session:** 2026-12-20. Lesson 2 parts 1–2 (coupling, interfaces), Lab 2A done, repo set up and pushed.
+- **Last session:** 2026-12-21. Lesson 3: abstraction taught from zero, ✅ earned (WhatsApp → his own EFT example → code he uses → code he writes → when not to abstract → TypeScript transfer test → own-words definition). This slower format worked well; keep it.
 - **Concept status:** see `CONCEPTS.md`.
-- **Next lesson:** re-teach **abstraction from zero**, only abstraction. Then contracts, then polymorphism (its own lesson), then dependency injection (Lesson 2 part 3: `WizardService` receives `INotificationSender` through its constructor instead of `new EmailSender()`).
+- **Next lesson:** **contracts** (only contracts; build on abstraction: the outside of an abstraction, made into a promise). Reuse the restaurant menu. Contexts: C# interface, Vue props, API JSON shape, SQL stored procedure parameters. Use the warm-up in homework item 5. Then polymorphism (its own lesson), then dependency injection (`WizardService` receives `INotificationSender` through its constructor instead of `new EmailSender()`).
 
 ## Open homework
-1. Step bar investigation (at work): where is the wizard's current step stored, why does it survive a refresh, and what happens if a user jumps from step 2 to step 5?
-2. Concept spotting (at work, 10 min): one loose coupling, one tight coupling, and is the tight one actually a problem?
+1. ~~Step bar investigation~~ Done: the step is in the URL/route; no guard stops skipping; skipped steps load defaults. Suggested he ask his lead whether that's intended.
+2. Concept spotting (at work): found loose coupling (IRepository). Still to find one **tight** coupling (`new ConcreteClass()`, hard-coded values, static helper calls) and judge whether it's a problem.
+2b. Write his own **abstraction** entry in `CONCEPTS.md` using the template.
 3. Rewrite Lab 1 from memory in `Module01_CSharp/01_ValueVsReference/` (PointS, PointC, MoveS, MoveC, ReplaceC, ref, strings), with predictions as comments. Compare with the old reference project only afterwards.
 4. Lab 2A questions A–C (answer after abstraction and polymorphism are re-taught):
    - A. Why can the loop call `Send` on three different classes without knowing which is which?
